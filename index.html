@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Voice Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">Aura</h1>
+            <p class="tagline">Your Intelligent Voice Assistant</p>
+        </header>
+
+        <div class="assistant-container">
+            <div class="status-indicator" id="statusIndicator">
+                <div class="pulse"></div>
+            </div>
+            
+            <div class="response-display" id="responseDisplay">
+                <p class="greeting">Hi! I'm Aura. Click the microphone and say something.</p>
+            </div>
+
+            <div class="transcript-box" id="transcriptBox">
+                <p id="transcript" class="transcript-text"></p>
+            </div>
+
+            <button class="mic-button" id="micButton" aria-label="Start listening">
+                <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                    <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                    <line x1="12" y1="19" x2="12" y2="23"></line>
+                    <line x1="8" y1="23" x2="16" y2="23"></line>
+                </svg>
+            </button>
+
+            <div class="controls">
+                <button class="control-btn" id="clearBtn">Clear History</button>
+                <button class="control-btn" id="settingsBtn">Settings</button>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <span class="feature-icon">🎤</span>
+                <p>Voice Recognition</p>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🗣️</span>
+                <p>Voice Response</p>
+            </div>
+            <div class="feature">
+                <span class="feature-icon">🧠</span>
+                <p>Smart Assistant</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Aura. Made with ❤️</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
